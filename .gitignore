@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/
+
+# Setup state (contains credentials)
+.claude/setup-progress.json
+
+# Development nested repos — templates
+DEVELOPMENT/templates/mvp-template/
+DEVELOPMENT/templates/demo-template/
+DEVELOPMENT/templates/artifact-template/
+
+# Development nested repos — builds
+DEVELOPMENT/builds/apps/*/
+DEVELOPMENT/builds/demos/*/
+DEVELOPMENT/builds/artifacts/*/
+
+# Keep the build directory structure
+!DEVELOPMENT/builds/apps/.gitkeep
+!DEVELOPMENT/builds/demos/.gitkeep
+!DEVELOPMENT/builds/artifacts/.gitkeep
